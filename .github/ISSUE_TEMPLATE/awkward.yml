@@ -1,0 +1,31 @@
+name: 이상하게 고친 문장
+description: 고친 글이 어색하거나 뜻이 달라졌을 때
+body:
+  - type: markdown
+    attributes:
+      value: "이 글은 누구나 볼 수 있습니다. 회사, 고객, 사람 이름과 금액처럼 알려지면 안 되는 내용은 가상의 내용으로 바꿔서 올려 주세요."
+  - type: textarea
+    id: before
+    attributes: {label: 원문}
+    validations: {required: true}
+  - type: textarea
+    id: after
+    attributes: {label: 고친 글}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: "어떻게 고쳐지길 바라셨나요?"}
+    validations: {required: true}
+  - type: input
+    id: kind
+    attributes: {label: 문서 종류와 파일 형식, placeholder: "제안서, pptx"}
+  - type: input
+    id: tool
+    attributes: {label: "쓰는 도구와 모델, 스킬 버전", placeholder: "도구 이름, 모델 이름, 1.0.0"}
+  - type: checkboxes
+    id: private
+    attributes:
+      label: 올리기 전에
+      options:
+        - label: 회사, 고객, 사람 이름과 금액을 가상의 내용으로 바꿨습니다
+          required: true

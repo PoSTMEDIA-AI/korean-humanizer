@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "korean-humanizer",
+  "displayName": "Korean Humanizer",
+  "version": "1.0.0",
+  "description": "한국어 업무 문서를 실무자가 쓴 글처럼 고치고, 숫자와 약속이 원문과 같은지 대조하는 스킬",
+  "suggestedPrompts": [
+    "이 메일에서 AI 티를 빼줘",
+    "제안서.pptx를 서식은 그대로 두고 다듬어줘",
+    "이 보고서를 뜻이 바뀌지 않게 조심스럽게 고쳐줘"
+  ],
+  "author": {
+    "name": "PoSTMEDIA-AI",
+    "url": "https://github.com/PoSTMEDIA-AI"
+  },
+  "homepage": "https://github.com/PoSTMEDIA-AI/korean-humanizer",
+  "repository": "https://github.com/PoSTMEDIA-AI/korean-humanizer",
+  "license": "Apache-2.0",
+  "keywords": [
+    "korean",
+    "writing",
+    "editing",
+    "humanizer",
+    "docx",
+    "pptx",
+    "hwpx"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Korean Humanizer"
+  short_description: "한국어 업무 문서를 고치고 숫자와 약속을 원문과 대조"
+  default_prompt: "$korean-humanizer 이 글을 다듬어줘"

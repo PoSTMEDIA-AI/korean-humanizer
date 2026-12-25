@@ -1,0 +1,22 @@
+{
+  "name": "korean-humanizer",
+  "displayName": "Korean Humanizer",
+  "version": "1.0.0",
+  "description": "한국어 업무 문서를 실무자가 쓴 글처럼 고치고, 숫자와 약속이 원문과 같은지 대조하는 스킬",
+  "author": {
+    "name": "PoSTMEDIA-AI",
+    "url": "https://github.com/PoSTMEDIA-AI"
+  },
+  "homepage": "https://github.com/PoSTMEDIA-AI/korean-humanizer",
+  "repository": "https://github.com/PoSTMEDIA-AI/korean-humanizer",
+  "license": "Apache-2.0",
+  "keywords": [
+    "korean",
+    "writing",
+    "editing",
+    "humanizer",
+    "docx",
+    "pptx",
+    "hwpx"
+  ]
+}

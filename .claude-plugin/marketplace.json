@@ -1,0 +1,14 @@
+{
+  "name": "postmedia-korean-humanizer",
+  "owner": {
+    "name": "PoSTMEDIA-AI"
+  },
+  "description": "한국어 업무 문서를 실무자가 쓴 글처럼 고치고, 숫자와 약속이 원문과 같은지 대조하는 스킬",
+  "plugins": [
+    {
+      "name": "korean-humanizer",
+      "source": "./",
+      "description": "한국어 업무 문서를 실무자가 쓴 글처럼 고치고, 숫자와 약속이 원문과 같은지 대조하는 스킬"
+    }
+  ]
+}

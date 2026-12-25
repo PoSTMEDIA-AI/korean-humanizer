@@ -1,0 +1,30 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tool:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, python: "3.8"}
+          - {os: ubuntu-latest, python: "3.13"}
+          - {os: windows-latest, python: "3.13"}
+          - {os: macos-latest, python: "3.13"}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python tests/test_doctext.py
+        env:
+          PYTHONUTF8: "1"
+      - name: versions match
+        shell: bash
+        run: |
+          v=$(python -c "import json; print(json.load(open('.claude-plugin/plugin.json', encoding='utf-8'))['version'])")
+          for f in plugin.json .antigravity-plugin/plugin.json; do grep -qF "\"version\": \"$v\"" "$f" || exit 1; done
+          grep -qF "version: \"$v\"" skills/korean-humanizer/SKILL.md
+          grep -qF "## $v" CHANGELOG.md

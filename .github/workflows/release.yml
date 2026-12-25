@@ -1,0 +1,17 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: tag matches version
+        run: grep -qF "\"version\": \"${GITHUB_REF_NAME#v}\"" .claude-plugin/plugin.json
+      - run: cd skills && zip -r ../korean-humanizer.zip korean-humanizer
+      - run: gh release create "$GITHUB_REF_NAME" korean-humanizer.zip --generate-notes || gh release upload "$GITHUB_REF_NAME" korean-humanizer.zip --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
